@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dusk Post — a paper-plane delivery run</title>
+<meta name="description" content="Fly a paper plane carrying the evening mail down a sunset canyon. Thread the glowing delivery rings, ride thermals, dodge wind gusts, beat the dusk.">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #1c0b2e;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  #stage { width: min(100vw, calc(100vh * 16 / 9)); }
+  canvas {
+    display: block; width: 100%; height: auto;
+    border-radius: 10px;
+    box-shadow: 0 18px 60px rgba(0,0,0,0.55);
+    cursor: crosshair; touch-action: none;
+  }
+  p.hint {
+    color: #cdb4e0; text-align: center; margin: 10px 0 0;
+    font-size: 14px; letter-spacing: 0.02em;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Dusk Post game canvas"></canvas>
+  <p class="hint">W/S or mouse to steer · hold SPACE to flap · A/D brake/lean · P pause · R restart</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
